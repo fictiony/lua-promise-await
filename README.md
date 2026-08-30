@@ -1,7 +1,10 @@
+
+
 # lua-promise-await
 
 #### 介绍
 Lua版本的Promise和async/await实现，功能基本等同于JS中的Promise和async/await
+英文版本见 [README.en.md](README.en.md)
 
 #### 软件架构
 软件架构说明
